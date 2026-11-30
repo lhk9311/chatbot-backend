@@ -1,10 +1,10 @@
 {
   "name": "chatbot-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "소프트웨어 라이선스 헬프데스크 챗봇 백엔드 (FAQ 우선 + OpenAI fallback)",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
@@ -14,6 +14,7 @@
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "mysql2": "^3.26.0",
     "openai": "^6.37.0",
     "socket.io": "^4.8.3"
   }
